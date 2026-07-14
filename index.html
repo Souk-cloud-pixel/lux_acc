@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lux Accessoirs — Sacs, Portefeuilles & Accessoires Premium | Casablanca</title>
+  <meta name="description" content="Lux Accessoirs — Sacs, Portefeuilles & Accessoires Premium. Livraison partout au Maroc. Commandez sur WhatsApp.">
+  <meta name="keywords" content="sacs, portefeuilles, accessoires, maroc, casablanca, luxe, maroquinerie">
+  <meta property="og:title" content="Lux Accessoirs — Sacs, Portefeuilles & Accessoires Premium">
+  <meta property="og:description" content="Livraison partout au Maroc 🚚">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <span>🚚 Livraison 24h partout au Maroc</span>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="logo">
+        <div class="logo-icon">S</div>
+        <div class="logo-text">
+          <span class="logo-main">LUX</span>
+          <span class="logo-sub">Accessoires</span>
+        </div>
+      </a>
+      <div class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="nav-links" id="navLinks">
+        <a href="#accueil" class="active">Accueil</a>
+        <a href="#products">Produits</a>
+        <a href="#shipping">Livraison</a>
+        <a href="#contact">Contact</a>
+        <a href="https://www.instagram.com/lux__accessoirs?igsh=MThvenFnazhnb3dqcQ%3D%3D&utm_source=qr" target="_blank" class="nav-social"><i class="fab fa-instagram"></i></a>
+        <a href="https://vt.tiktok.com/ZSXr4wKEU/" target="_blank" class="nav-social"><i class="fab fa-tiktok"></i></a>
+        <a href="https://wa.me/212780460572" target="_blank" class="nav-wa"><i class="fab fa-whatsapp"></i> 0780460572</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="accueil">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <div class="hero-content fade-in-up">
+        <div class="hero-badge">📍 Casablanca</div>
+        <h1>LUX</h1>
+        <p class="hero-sub">Portefeuilles · Sacs · Accessoires Premium</p>
+        <p class="hero-desc">🚚 Livraison 24h partout au Maroc | 💵 Paiement à la livraison</p>
+        <div class="hero-btns">
+          <a href="#products" class="btn btn-dark"><i class="fas fa-shopping-bag"></i> Découvrir</a>
+          <a href="https://wa.me/212780460572?text=Bonjour%20Lux Accessoirs%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20produits" target="_blank" class="btn btn-outline"><i class="fab fa-whatsapp"></i> Commander</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🚚</div>
+          <h4>Livraison partout</h4>
+          <p>Partout au Maroc 🇲🇦</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💵</div>
+          <h4>Paiement à la livraison</h4>
+          <p>Payez en recevant votre colis</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">✨</div>
+          <h4>Qualité Premium</h4>
+          <p>Matériaux haut de gamme</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💬</div>
+          <h4>WhatsApp</h4>
+          <p>0780460572</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="filters">
+        <button class="cat-filter active" data-cat="all" onclick="filterProducts('all')">Tous</button>
+        <button class="cat-filter" data-cat="homme" onclick="filterProducts('homme')">👔 Homme</button>
+        <button class="cat-filter" data-cat="femme" onclick="filterProducts('femme')">👛 Femme</button>
+      </div>
+      <div class="products-grid" id="productsGrid">
+      </div>
+    </div>
+  </section>
+
+  <!-- Shipping -->
+  <section class="section bg-cream" id="shipping">
+    <div class="container">
+      <div class="shipping-card">
+        <h2>🚚 Livraison</h2>
+        <p class="shipping-note">Livraison en 24h partout au Maroc 🇲🇦</p>
+        <p class="shipping-delay">⏱ Livraison en 24h partout au Maroc</p>
+        <p class="shipping-address">📍 Casablanca</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2>Contactez-nous</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <span class="contact-icon">📞</span>
+          <div>
+            <h4>Téléphone</h4>
+            <a href="tel:0780460572">0780460572</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">📍</span>
+          <div>
+            <h4>Adresse</h4>
+            <p>Casablanca, Maroc</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">💬</span>
+          <div>
+            <h4>WhatsApp</h4>
+            <a href="https://wa.me/212780460572" target="_blank">0780460572</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon"><i class="fab fa-instagram"></i></span>
+          <div>
+            <h4>Instagram</h4>
+            <a href="https://www.instagram.com/lux__accessoirs?igsh=MThvenFnazhnb3dqcQ%3D%3D&utm_source=qr" target="_blank">@lux__accessoirs</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon"><i class="fab fa-tiktok"></i></span>
+          <div>
+            <h4>TikTok</h4>
+            <a href="https://vt.tiktok.com/ZSXr4wKEU/" target="_blank">@lux__accessoirs</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="footer-logo-icon">S</div>
+            <div>
+              <h3>LUX</h3>
+              <p>Accessoires Premium</p>
+            </div>
+          </div>
+          <p class="footer-desc">Portefeuilles, sacs et accessoires premium au Maroc. Qualité et élégance.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Liens</h4>
+          <a href="#accueil">Accueil</a>
+          <a href="#products">Produits</a>
+          <a href="#shipping">Livraison</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-links">
+          <h4>Catégories</h4>
+          <a href="#products">Sacs</a>
+          <a href="#products">Portefeuilles</a>
+          <a href="#products">Accessoires</a>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>📞 <a href="tel:0780460572">0780460572</a></p>
+          <p>📍 Casablanca, Maroc</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/lux__accessoirs?igsh=MThvenFnazhnb3dqcQ%3D%3D&utm_source=qr" target="_blank" class="footer-social-link"><i class="fab fa-instagram"></i></a>
+            <a href="https://vt.tiktok.com/ZSXr4wKEU/" target="_blank" class="footer-social-link"><i class="fab fa-tiktok"></i></a>
+            <a href="https://wa.me/212780460572" target="_blank" class="footer-social-link"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>🚚 Livraison 24h partout au Maroc</p>
+        <p>© 2026 Lux Accessoirs — Tous droits réservés</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/212780460572" target="_blank" class="wa-float" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
